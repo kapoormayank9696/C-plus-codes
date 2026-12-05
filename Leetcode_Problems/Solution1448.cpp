@@ -5,7 +5,7 @@ using namespace std;
 
 // TreeNode class for the binary tree
 class TreeNode {
-    
+    // Public Specifier
     public:
     int val;
     TreeNode* left;
