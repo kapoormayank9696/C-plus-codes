@@ -1,5 +1,4 @@
 // Sum of Root To Leaf Binary Numbers Algorithm Implementation In C++
-
 #include <iostream>
 #include <vector>
 using namespace std;
