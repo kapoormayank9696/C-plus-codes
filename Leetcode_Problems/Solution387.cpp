@@ -1,4 +1,4 @@
-// First Unique Character in a String
+// LeetCode Problem 387 : First Unique Character in a String
 #include <iostream>
 #include <string>
 #include <vector>
