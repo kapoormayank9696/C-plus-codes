@@ -1,4 +1,4 @@
-// LeetCode : 3Sum
+// LeetCode Problem 15 : 3Sum
 #include <iostream>
 #include <vector>
 #include <algorithm>
