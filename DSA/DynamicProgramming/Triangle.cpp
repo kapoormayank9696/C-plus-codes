@@ -32,6 +32,7 @@ int main() {
     };
 
     cout << "Triangle: " << endl;
+    
     for (int i = 0; i < triangle.size(); i++) {
         for (int j = 0; j < triangle[i].size(); j++) {
             cout << triangle[i][j] << " ";
