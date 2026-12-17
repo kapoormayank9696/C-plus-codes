@@ -19,6 +19,7 @@ int numDecodings(string s) {
             dp[i] = dp[i] + dp[i-2];
         }
     }
+    
     return dp[n];
 }
 
