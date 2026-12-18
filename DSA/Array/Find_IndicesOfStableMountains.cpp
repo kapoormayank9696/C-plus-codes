@@ -23,6 +23,7 @@ int main() {
     for(int i=0;i<height.size();i++) {
         cout << height[i] << " ";
     }
+    
     cout << endl;
     vector<int> result = stableMountains(height,threshold);
     cout << "Stable Mountains Indices: ";
