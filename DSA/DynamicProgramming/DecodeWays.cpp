@@ -1,4 +1,4 @@
-// Decode Ways Algorithm Implementation In Java
+// Decode Ways Algorithm Implementation In C++
 #include<iostream>
 #include<vector>
 #include<algorithm>
