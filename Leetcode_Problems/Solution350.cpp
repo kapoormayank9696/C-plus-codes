@@ -1,4 +1,4 @@
-// LeetCode Problem Intersection of Two Arrays II
+// LeetCode Problem 350 : Intersection of Two Arrays II
 #include <iostream>
 #include <vector>
 #include <algorithm>
