@@ -23,6 +23,6 @@ int main() {
     }
     cout << endl;
 
-    cout << "Sigle Non Duplicate: " << singleNonDuplicate(nums) << endl;
+    cout << "Single Non Duplicate: " << singleNonDuplicate(nums) << endl;
     return 0;
 }
