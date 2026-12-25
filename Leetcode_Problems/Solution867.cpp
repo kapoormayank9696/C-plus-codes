@@ -1,4 +1,4 @@
-// Transpose Matrix Algorithm Implementation In C++
+// LeetCode Problem 867 : Transpose Matrix
 #include <iostream>
 #include <vector>
 #include <algorithm>
