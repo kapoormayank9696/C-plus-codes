@@ -1,4 +1,4 @@
-// Shift 2D Grid Algorithm Implementation In C++
+// LeetCode Problem 1260 : Shift 2D Grid
 #include <iostream>
 #include <vector>
 using namespace std;
